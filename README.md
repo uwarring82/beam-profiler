@@ -39,7 +39,7 @@ Further states: [offline](docs/images/01-offline.png), [warm-up](docs/images/02-
 
 ## Browser workbench
 
-For the 280 nm trapped-ion beam sampler, the proposed camera benchmark uses dark frames and calibrated spot displacements to measure centroid repeatability. [UV beam sampler benchmark notes](https://uv-beamsampler-a992b6.pages.rz.uni-freiburg.de/#benchmarks)
+The 280 nm polished-mirror benchmark used the Blackfly BFLY-U3-23S6M at 5.86 µm/px. Over 360 sampled frames its median D4σ diameter was 1.38 × 1.16 mm at the sensor, with centroid standard deviations of 0.13 px horizontally and 0.16 px vertically. The report shows how background threshold affects diameter and why an independent gain calibration is needed for a quantum-efficiency measurement. [Benchmark report and native-frame analysis](https://uv-beamsampler-a992b6.pages.rz.uni-freiburg.de/benchmarks/polished-mirror/)
 
 The public workbench starts with a precomputed sample measurement. **Open frame** reads a single 8/16-bit monochrome PNG/TIFF or a snapshot ZIP with its raw frame, dark reference and calibration. Standalone files start in pixels and use the full scale of their storage type. Set the effective scale and sensor maximum under **ROI & analysis settings** for unscaled 10/12-bit camera data. The image limit is 4 MP and the input file limit is 48 MiB.
 
